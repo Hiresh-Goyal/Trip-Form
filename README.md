@@ -1,2 +1,2 @@
-# Simple-trip-form-with-data-storing-capabilities
+# Trip-Form
 It is a simple form which uses xampp to store the entered data into mysql
